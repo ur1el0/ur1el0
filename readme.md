@@ -2,11 +2,15 @@
 
 I'm a BSIT student and backend-focused software developer at Manuel S. Enverga University Foundation. I build backend APIs, full-stack web apps, and Android apps.
 
-AI-assisted agentic workflows are part of how I work. I regularly use OpenAI Codex and Google Antigravity to plan, implement, and refine features.
+AI-assisted agentic workflows are central to how I build software. I regularly use OpenAI Codex and Google Antigravity to plan, implement, and refine features while keeping architecture and code quality under strict review.
 
 In 2026, I completed the Open iT Applied Full Stack Development Bootcamp as a Top Performer in the Full Stack Track.
 
-[Portfolio](https://roosc-zano.vercel.app) · [LinkedIn](https://www.linkedin.com/in/roosc-za%C3%B1o-08568a357/)
+## Current Focus & Perspectives
+
+- **Agentic Development:** Moving beyond treating AI as autocomplete toward orchestrating coding agents with clear specifications, architectural boundaries, and thorough diff reviews. Agents accelerate implementation, but engineering judgment and validation remain essential.
+- **Learning GitHub Foundations:** Strengthening my command of GitHub fundamentals—structured branching, atomic commits, pull request discipline, and CI-backed workflows—because faster AI-assisted iteration only scales when supported by reliable version control habits.
+- **Building Private Projects with AI:** Actively developing a range of private projects—including automation and monitoring pipelines, browser extensions, data utilities, and full-stack web applications—to explore new problem spaces, harden security and deployment practices, and evaluate where agentic workflows excel or require tighter human oversight.
 
 ## Agentic Development
 
@@ -67,3 +71,4 @@ In 2026, I completed the Open iT Applied Full Stack Development Bootcamp as a To
 ### **Certification**
 
 Microsoft Certified: Azure Fundamentals (AZ-900) — 2026
+</details>
