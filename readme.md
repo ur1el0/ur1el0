@@ -8,9 +8,9 @@ In 2026, I completed the Open iT Applied Full Stack Development Bootcamp as a To
 
 ## Current Focus & Perspectives
 
-- **Agentic Development:** Moving beyond treating AI as autocomplete toward orchestrating coding agents with clear specifications, architectural boundaries, and thorough diff reviews. Agents accelerate implementation, but engineering judgment remains essential.
-- **Learning GitHub Foundations:** Strengthening my command of GitHub fundamentals—structured branching, pull request discipline, and repository workflows—because faster AI-assisted iteration only scales when backed by reliable version control habits.
-- **Building Private Projects with AI:** Actively developing private projects with AI to explore new problem spaces, prototype end-to-end systems rapidly, and evaluate where agentic workflows excel or require tighter human oversight.
+- **Agentic Development:** Moving beyond treating AI as autocomplete toward orchestrating coding agents with clear specifications, architectural boundaries, and thorough diff reviews. Agents accelerate implementation, but engineering judgment and validation remain essential.
+- **Learning GitHub Foundations:** Strengthening my command of GitHub fundamentals—structured branching, atomic commits, pull request discipline, and CI-backed workflows—because faster AI-assisted iteration only scales when supported by reliable version control habits.
+- **Building Private Projects with AI:** Actively developing a range of private projects—including automation and monitoring pipelines, browser extensions, data utilities, and full-stack web applications—to explore new problem spaces, harden security and deployment practices, and evaluate where agentic workflows excel or require tighter human oversight.
 
 ## Agentic Development
 
